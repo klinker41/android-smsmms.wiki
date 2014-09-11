@@ -11,6 +11,8 @@ This wiki should be used to simplify this code further for easier use. Feel free
 
 **MMS**:
 
-* How to send MMS:
+* How to send a MMS:
 
 Google Voice:
+
+* How to send a GV message:
